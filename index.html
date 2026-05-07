@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI City Explorer</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <section id="landing-page" class="landing-page">
+        <div class="animated-bg"></div>
+        <nav class="navbar glass-effect">
+            <div class="nav-logo glow-text">🚀 Nexus City AI</div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn glow-hover" aria-label="Toggle Dark Mode">☀️</button>
+                <button class="nav-btn start-btn-trigger glow-hover">Initialize</button>
+            </div>
+        </nav>
+
+        <div class="hero-section">
+            <div class="logo-icon-large pulse-glow">🌐</div>
+            <h1 class="gradient-text">The World at Your Fingertips</h1>
+            <p>Your futuristic, hyper-intelligent guide to discovering the universe's best attractions.</p>
+            <button class="start-btn start-btn-trigger cyber-btn">Start Exploring</button>
+        </div>
+
+        <div class="ai-description-section glass-effect">
+            <h2 class="glow-text">Powered by Next-Gen Intelligence</h2>
+            <div class="ai-content">
+                <p>This isn't just a search engine—it's a conversational AI entity built on the cutting-edge Gemini architecture. It utilizes advanced Natural Language Processing to decode not just <em>where</em> you want to go, but <em>why</em>.</p>
+                <p>Whether you crave a cyberpunk night out in Tokyo, a historic deep-dive in Rome, or a hidden culinary gem in Paris, the AI dynamically synthesizes hyper-personalized itineraries in milliseconds.</p>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h2 class="glow-text">Why is it the best?</h2>
+            <div class="features-grid">
+                <div class="feature-card glass-effect">
+                    <h3>🧠 Neural Intelligence</h3>
+                    <p>Powered by advanced generative models to understand your exact travel desires and craft bespoke recommendations.</p>
+                </div>
+                <div class="feature-card glass-effect">
+                    <h3>⚡ Real-Time Context</h3>
+                    <p>Get instantaneous, dynamic suggestions tailored to your mood, bypassing outdated static travel blogs entirely.</p>
+                </div>
+                <div class="feature-card glass-effect">
+                    <h3>✨ Stunning Interface</h3>
+                    <p>Experience a fluid, glassmorphic UI with vibrant neon accents that makes planning your trip feel like living in the future.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="comparison-section">
+            <h2 class="glow-text">Why it's better than the rest</h2>
+            <div class="comparison-content">
+                <div class="comparison-item glass-effect">
+                    <h4>Traditional Maps</h4>
+                    <p>Overwhelming pins, generic reviews, and requires endless manual searching.</p>
+                </div>
+                <div class="vs-badge neon-border">VS</div>
+                <div class="comparison-item highlight glass-effect glow-box">
+                    <h4 class="gradient-text">Nexus City AI</h4>
+                    <p>Conversational, context-aware, and serves you exactly what you want instantly.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2 class="glow-text">Ready to discover hidden gems?</h2>
+            <button class="start-btn start-btn-trigger cyber-btn">Engage Chat Interface</button>
+        </div>
+    </section>
+
+    <div id="app-container" class="app-container hidden">
+        <header class="app-header">
+            <button id="back-btn" class="back-btn" aria-label="Go Back">← Back</button>
+            <div class="logo-container">
+                <div class="logo">
+                    <span class="logo-icon">🌍</span>
+                    <h2>City Explorer AI</h2>
+                </div>
+                <p class="subtitle">Discover local attractions with your personal guide.</p>
+            </div>
+            <div></div>
+        </header>
+
+        <main class="chat-container">
+            <div id="chat-box" class="chat-box">
+                <div class="message bot-message">
+                    <div class="bubble">Hello! I am your AI City Explorer. What city are you exploring today, and what kind of attractions interest you? (e.g., "Museums in Paris", "Parks in Tokyo")</div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn" class="send-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
